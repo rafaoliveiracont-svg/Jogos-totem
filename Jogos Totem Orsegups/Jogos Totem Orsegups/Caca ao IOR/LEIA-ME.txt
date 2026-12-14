@@ -1,0 +1,16 @@
+CAÇA AO IOR - INSTALAÇÃO NO TOTEM
+
+1. Copie a pasta "caca-ao-ior" para o totem, por exemplo em C:\Totem\caca-ao-ior
+   (mantenha o index.html e a pasta img juntos).
+
+2. Teste: dê dois cliques no index.html. Funciona sem internet.
+
+3. Modo quiosque no Edge:
+   msedge.exe --kiosk "file:///C:/Totem/caca-ao-ior/index.html" --edge-kiosk-type=fullscreen --no-first-run
+   Para abrir sozinho ao ligar: coloque um atalho com esse comando em Win+R > shell:startup.
+
+4. Regras: 9 itens escondidos em posições sorteadas a cada partida, 2 minutos de tempo.
+   Depois de 30 s sem achar nada, um item pisca como dica.
+   Ranking do dia com os 5 melhores tempos (empate: menos toques errados). Zera à meia-noite.
+
+5. Sem toque por 45 s durante a partida (ou 30 s na tela final), volta à tela inicial.

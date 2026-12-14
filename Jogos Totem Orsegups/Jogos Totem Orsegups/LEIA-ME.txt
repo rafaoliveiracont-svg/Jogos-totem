@@ -1,0 +1,12 @@
+JOGOS DO TOTEM ORSEGUPS (funcionam sem internet)
+
+Cada pasta é um jogo independente:
+  Jogo da Memoria / index.html
+  Caca ao IOR     / index.html
+  Quiz de Natal   / index.html
+
+Para abrir: extraia o .zip, entre na pasta do jogo e abra o index.html com o Microsoft Edge.
+Não abra de dentro do .zip e não separe o index.html das pastas img e comum.
+
+Modo quiosque (tela cheia), exemplo para o Quiz:
+msedge.exe --kiosk "file:///C:/Totem/Jogos Totem Orsegups/Quiz de Natal/index.html" --edge-kiosk-type=fullscreen --no-first-run

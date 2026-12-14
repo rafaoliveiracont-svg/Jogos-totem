@@ -1,0 +1,17 @@
+QUIZ DE NATAL ORSEGUPS - INSTALAÇÃO NO TOTEM
+
+1. Copie a pasta "quiz-natal" para o totem, por exemplo em C:\Totem\quiz-natal
+   (mantenha o index.html e a pasta img juntos).
+
+2. Teste: dê dois cliques no index.html. Funciona sem internet.
+
+3. Modo quiosque no Edge:
+   msedge.exe --kiosk "file:///C:/Totem/quiz-natal/index.html" --edge-kiosk-type=fullscreen --no-first-run
+   Para abrir sozinho ao ligar: coloque um atalho com esse comando em Win+R > shell:startup.
+
+4. Regras: 10 perguntas sorteadas do banco de 25 (no máximo 3 por tema), 15 s cada.
+   Acerto vale 500 pontos + até 500 pela rapidez. Depois de cada resposta aparece a explicação.
+   Ranking do dia com os 5 maiores pontuações (empate: menor tempo total). Zera à meia-noite.
+
+5. Para trocar perguntas: abra o index.html no Bloco de Notas, procure "Banco aprovado"
+   e edite as linhas no formato [tema, pergunta, certa, [3 erradas], explicação].

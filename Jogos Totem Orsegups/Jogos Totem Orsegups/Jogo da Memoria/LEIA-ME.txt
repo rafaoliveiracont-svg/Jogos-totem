@@ -1,0 +1,18 @@
+JOGO DA MEMÓRIA DE NATAL ORSEGUPS - INSTALAÇÃO NO TOTEM
+
+1. Copie a pasta "jogo-memoria-natal" para o totem, por exemplo em C:\Totem\jogo-memoria-natal
+   (mantenha o index.html e a pasta img juntos).
+
+2. Teste: dê dois cliques no index.html. Ele abre no navegador e funciona sem internet.
+   (Sem internet, a fonte Poppins é trocada pela fonte padrão do Windows.)
+
+3. Modo quiosque no Edge (tela cheia, sem barra nem saída):
+   msedge.exe --kiosk "file:///C:/Totem/jogo-memoria-natal/index.html" --edge-kiosk-type=fullscreen --no-first-run
+   Para abrir sozinho ao ligar: crie um atalho com esse comando na pasta de inicialização
+   (Win+R > shell:startup) ou configure o Acesso Atribuído do Windows.
+
+4. Ranking do dia: fica salvo no próprio totem e zera sozinho à meia-noite.
+   Mostra os 5 melhores tempos (empate decide pelo menor número de jogadas).
+
+5. Tempos automáticos: 45 s sem toque durante a partida volta para a tela inicial;
+   30 s na tela final também.
